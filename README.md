@@ -216,6 +216,7 @@ flowchart BT
 - **AutoHarness** — "Improving LLM Agents by Automatically Synthesizing a Code Harness". Lou et al. *arXiv* 2026.† — Uses iterative code refinement with environment feedback to auto-synthesize a code harness.
 - **Hyperagents** — Zhang et al. *arXiv* 2026.† [[paper]](https://arxiv.org/abs/2603.19461) — A meta-agent controls how to modify task agents to create new ones.
 - **Ouroboros** — "Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution". Razzhigaev et al. *arXiv* 2026.† [[paper]](https://arxiv.org/abs/2608.08311) [[code]](https://github.com/razzant/ouroboros) — Documents recursive and experience-driven core evolution in a coding-agent harness, with reviewed commits becoming the runtime for later work.
+- **AutoRef** — "Harness Optimization for Agentic Multi-Reference Image Generation". Oshima et al. *ICLR* 2027. [[paper]](https://arxiv.org/abs/2609.35530) [[code]](https://github.com/KuOnoda/AutoRef) — A coding agent rewrites the harness code around a frozen image generator; separate tasks supply feedback and select candidates, and a beam of top-ranked harnesses seeds the next round.
 
 #### 2.5 Evolutionary & Program Search
 
