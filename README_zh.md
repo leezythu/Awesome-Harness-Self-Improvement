@@ -214,6 +214,7 @@ flowchart BT
 - **Self-Harness** — "Harnesses That Improve Themselves". Zhang 等. *arXiv* 2026.† [[论文]](https://arxiv.org/abs/2606.09498) — 提出-评估-接受循环：弱点挖掘 → 有界 harness 提案 → 在 held-in/held-out 上做回归验证。
 - **AutoHarness** — "Improving LLM Agents by Automatically Synthesizing a Code Harness". Lou 等. *arXiv* 2026.† — 用带环境反馈的迭代代码精炼自动合成 harness。
 - **Hyperagents** — Zhang 等. *arXiv* 2026.† [[论文]](https://arxiv.org/abs/2603.19461) — 由元智能体控制如何修改任务智能体以创建新智能体。
+- **AutoRef** — "Harness Optimization for Agentic Multi-Reference Image Generation". Oshima 等. *ICLR* 2027. [[论文]](https://arxiv.org/abs/2609.35530) [[代码]](https://github.com/KuOnoda/AutoRef) — 编程智能体在冻结的图像生成模型外改写 harness 代码；提供反馈的任务与筛选候选的任务相互分离，排名靠前的多个 harness 进入下一轮搜索。
 
 #### 2.5 进化搜索与程序搜索
 
