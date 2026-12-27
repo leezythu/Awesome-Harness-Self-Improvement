@@ -310,6 +310,7 @@ flowchart BT
 - **Automated Design of Agentic Systems: A Survey** — Madžar & Mekterović. *Preprints.org* 2026.† — 沿目标/搜索/表示/反馈四轴综述 33 种 ADAS 方法。
 - **Agent Harness for Large Language Model Agents: A Survey** — Meng 等. *Preprints.org* 2026.† [[仓库]](https://github.com/Gloriaameng/Awesome-Agent-Harness) — 将 harness 形式化为 H=(E,T,C,S,L,V)；对自我改进所作用的基底给出互补的系统视角。
 - **The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents** — Lee & Park. *SSRN* 2026.† [[论文]](https://ssrn.com/abstract=7186738) — 综述自我改进的 harness 所改动的对象：循环控制、技能（包括智能体如何习得技能）与 harness 本身，并讨论如何区分 harness 带来的提升与模型带来的提升。
+- **Diving into Reliable Self-Evolving Agents: A Survey** — Wang et al. *Preprints.org* 2026.† [[论文]](https://doi.org/10.20944/preprints202609.0913.v1) — 梳理运行时 harness 的更新，并讨论如何在新任务上检验改进程序能否提出更好的修改。
 
 ### 7. 毗邻领域（焦点外）
 
